@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Find in conversation",
+    "description": "Press Ctrl+F (Command+F on macOS) or the magnifier in the conversation header to search the conversation you are reading. Matches are highlighted, Enter and Shift+Enter step through them, Esc closes the bar, and selected text in the transcript pre-fills the field. Only loaded, visible text is searched: load earlier history first to include it, and folded tool details are skipped. The Web build binds Ctrl+Alt+F (Command+Option+F on macOS) by default."
+  }
+}

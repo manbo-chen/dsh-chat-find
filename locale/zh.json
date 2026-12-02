@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "对话内查找",
+    "description": "按 Ctrl+F（macOS 为 Command+F），或点击对话标题栏右侧的放大镜，在当前对话里查找文字。匹配结果会高亮，Enter 和 Shift+Enter 逐条跳转，Esc 关闭查找栏；在对话里选中一段文字再打开查找，会自动填入这段文字。只搜索已加载且可见的内容：更早的历史请先加载，折叠起来的工具详情不参与搜索。网页版默认按键为 Ctrl+Alt+F（macOS 为 Command+Option+F）。"
+  }
+}

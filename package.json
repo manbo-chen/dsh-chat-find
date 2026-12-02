@@ -1,0 +1,56 @@
+{
+  "name": "dsh-chat-find",
+  "version": "0.1.0",
+  "description": "Find text inside the current DeepSeek Harness conversation, like a browser's Ctrl+F: a find bar with match highlighting, step-through navigation, and a session-header magnifier, scoped to the visible transcript.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "deepseek",
+    "harness",
+    "dsh",
+    "dsh-plugin",
+    "find",
+    "search",
+    "conversation",
+    "ctrl-f"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/manbo-chen/dsh-chat-find.git"
+  },
+  "homepage": "https://github.com/manbo-chen/dsh-chat-find#readme",
+  "bugs": {
+    "url": "https://github.com/manbo-chen/dsh-chat-find/issues"
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}
